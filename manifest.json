@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Modern Bookmark Manager",
+  "version": "1.0",
+  "description": "A clean, dark-themed bookmark manager with search and nested folders.",
+  "permissions": [
+    "bookmarks",
+    "favicon"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Bookmarks"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
